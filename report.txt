@@ -1,0 +1,4 @@
+Suma : 50
+Średnia : 12.5
+Maksymalna : 20
+Minimalna : 5
